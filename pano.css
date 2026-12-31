@@ -1,0 +1,33 @@
+/* Yönetici panosu. Renkler ve düğmeler stil.css'ten gelir. */
+.pano-giris{min-height:calc(100vh - 8rem);display:grid;align-content:center;gap:1.25rem;max-width:26rem;margin-inline:auto}
+.pano-giris label,.pano-ara{display:grid;gap:.375rem;font-weight:600}
+.pano-kutu{width:100%;min-height:2.75rem;padding:.5rem .875rem;border:1px solid var(--kenar);border-radius:var(--kose);background:var(--kagit);font-weight:400}
+.pano-hata{color:var(--yanlis);font-weight:600}
+.pano-hata:empty{display:none}
+.pano-ust{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:start;gap:.75rem 1.5rem;margin-bottom:1.5rem}
+.pano-ust>div{display:grid;gap:.375rem}
+.pano-arac{display:grid;grid-template-columns:minmax(0,22rem) auto;justify-content:space-between;align-items:end;gap:.75rem 1.5rem;margin-bottom:1rem}
+.pano-tablo{width:100%;border-collapse:collapse;background:var(--kagit);border:1px solid var(--cizgi);border-radius:var(--kose);border-spacing:0}
+.pano-tablo th,.pano-tablo td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--cizgi);vertical-align:middle}
+.pano-tablo thead th{color:var(--soluk);font-size:var(--b-kucuk);font-weight:600}
+.pano-tablo tbody tr:last-child>*{border-bottom:0}
+.pano-tablo tbody th{overflow-wrap:anywhere;min-width:9rem}
+.pano-tablo td:last-child{text-align:right}
+.pano-sure{font-weight:700;font-variant-numeric:tabular-nums}
+.pano-tablo small{display:block;font-size:var(--b-kucuk);font-weight:400;color:var(--soluk)}
+.pano-tablo .burada{color:var(--dogru);font-weight:600}
+.pano-tablo .engelli{color:var(--yanlis);font-weight:600}
+.pano-is{display:inline-flex;flex-wrap:wrap;gap:.5rem;justify-content:flex-end}
+.dugme.tehlike{background:var(--yanlis-zemin);border-color:var(--yanlis);color:var(--yanlis)}
+.pano-bos{padding:2rem 1.25rem;background:var(--kagit);border:1px solid var(--cizgi);border-radius:var(--kose)}
+@media (max-width:44rem){
+  .pano-arac{grid-template-columns:minmax(0,1fr)}
+  .pano-tablo thead{display:none}
+  .pano-tablo,.pano-tablo tbody{display:block}
+  .pano-tablo tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.625rem 1rem;padding:1rem;border-bottom:1px solid var(--cizgi)}
+  .pano-tablo tr:last-child{border-bottom:0}
+  .pano-tablo tbody th,.pano-tablo td{padding:0;border:0}
+  .pano-tablo tbody th,.pano-tablo td:last-child{grid-column:1/-1;text-align:left}
+  .pano-tablo td[data-b]::before{content:attr(data-b);display:block;font-size:var(--b-kucuk);color:var(--soluk);font-weight:400}
+}
+@media (min-width:64rem){.pano-tablo td,.pano-tablo thead th{white-space:nowrap}.pano-is{flex-wrap:nowrap}}
