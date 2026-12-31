@@ -17,6 +17,11 @@
 .pano-tablo small{display:block;font-size:var(--b-kucuk);font-weight:400;color:var(--soluk)}
 .pano-tablo .burada{color:var(--dogru);font-weight:600}
 .pano-tablo .engelli{color:var(--yanlis);font-weight:600}
+.pano-tablo .duz{display:block;font-size:var(--b-kucuk);padding-inline:0}
+.pano-tablo .not-metni{color:var(--murekkep);background:var(--vurgu-zemin);border-radius:var(--kose-kucuk);padding:.375rem .625rem;margin-top:.375rem;max-width:22rem}
+.pano-tablo .not-acik>*{border-bottom:0}
+.pano-not form{display:flex;flex-wrap:wrap;align-items:end;gap:.75rem;text-align:left}
+.pano-not label{flex:1 1 18rem;display:grid;gap:.375rem;font-weight:600;white-space:normal;overflow-wrap:anywhere}
 .pano-is{display:inline-flex;flex-wrap:wrap;gap:.5rem;justify-content:flex-end}
 .dugme.tehlike{background:var(--yanlis-zemin);border-color:var(--yanlis);color:var(--yanlis)}
 .pano-bos{padding:2rem 1.25rem;background:var(--kagit);border:1px solid var(--cizgi);border-radius:var(--kose)}
@@ -25,7 +30,8 @@
   .pano-tablo thead{display:none}
   .pano-tablo,.pano-tablo tbody{display:block}
   .pano-tablo tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.625rem 1rem;padding:1rem;border-bottom:1px solid var(--cizgi)}
-  .pano-tablo tr:last-child{border-bottom:0}
+  .pano-tablo tr:last-child,.pano-tablo .not-acik{border-bottom:0}
+  .pano-not{padding-top:0!important}
   .pano-tablo tbody th,.pano-tablo td{padding:0;border:0}
   .pano-tablo tbody th,.pano-tablo td:last-child{grid-column:1/-1;text-align:left}
   .pano-tablo td[data-b]::before{content:attr(data-b);display:block;font-size:var(--b-kucuk);color:var(--soluk);font-weight:400}
